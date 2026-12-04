@@ -1,50 +1,50 @@
 {
-  "period": "11-04 to 12-03",
+  "period": "11-05 to 12-04",
   "favoriteModel": "claude-sonnet-5-5",
-  "totalTokens": "3.56b",
-  "sessions": 91,
+  "totalTokens": "3.54b",
+  "sessions": 90,
   "activeDays": "27/30",
-  "longestStreak": "15 days",
-  "currentStreak": "12 days",
+  "longestStreak": "14 days",
+  "currentStreak": "1 days",
   "codex": {
-    "totalTokens": 300121483,
-    "sessions": 32,
-    "inputTokens": 299124393,
-    "cachedInputTokens": 294571648,
-    "outputTokens": 997090,
-    "recordedSince": "11-04"
+    "totalTokens": 159900615,
+    "sessions": 13,
+    "inputTokens": 159332275,
+    "cachedInputTokens": 157107072,
+    "outputTokens": 568340,
+    "recordedSince": "11-05"
   },
   "antigravity": {
-    "totalTokens": 2424327655,
-    "sessions": 220,
-    "turns": 18773,
-    "inputTokens": 101622015,
-    "cachedInputTokens": 2309575069,
-    "outputTokens": 13130571
+    "totalTokens": 2306071339,
+    "sessions": 189,
+    "turns": 17547,
+    "inputTokens": 94255032,
+    "cachedInputTokens": 2199300533,
+    "outputTokens": 12515774
   },
   "combined": {
-    "totalTokens": "6.86b",
-    "sessions": 370
+    "totalTokens": "6.24b",
+    "sessions": 300
   },
-  "claudeTotalTokens": 3556220855,
+  "claudeTotalTokens": 3542511803,
   "metamuse": {
-    "totalTokens": 577741672,
-    "sessions": 25,
-    "inputTokens": 569840630,
-    "cachedInputTokens": 362751068,
-    "outputTokens": 7901042,
+    "totalTokens": 230700190,
+    "sessions": 8,
+    "inputTokens": 224232926,
+    "cachedInputTokens": 32073678,
+    "outputTokens": 6467264,
     "apiInputTokens": 190000000,
     "apiOutputTokens": 6200000,
     "apiTotalTokens": 196200000,
     "favoriteModel": "muse-wonder-1.0"
   },
   "grok": {
-    "totalTokens": 5376787,
-    "sessions": 2,
-    "turns": 7,
-    "inputTokens": 5332386,
-    "cachedInputTokens": 5021696,
-    "outputTokens": 44401
+    "totalTokens": 0,
+    "sessions": 0,
+    "turns": 0,
+    "inputTokens": 0,
+    "cachedInputTokens": 0,
+    "outputTokens": 0
   },
   "cursor": {
     "totalTokens": 0,
