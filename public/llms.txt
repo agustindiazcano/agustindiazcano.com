@@ -1,10 +1,10 @@
 # Agustin Diaz-Cano - Software Engineer
 
 ## AI Agent Usage (Last 30 Days)
-- **Combined Total**: ~6.24 Billion tokens across 300 sessions (2026-11-05 to 2026-12-04).
-- **Per-Agent Breakdown**: Claude Code (~3.54B tokens, 90 sessions) | Antigravity (~2306.1M tokens, 189 sessions) | Codex (~159.9M tokens, 13 sessions) | Meta Muse (~230.7M tokens, 8 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
+- **Combined Total**: ~6.31 Billion tokens across 297 sessions (2026-11-06 to 2026-12-05).
+- **Per-Agent Breakdown**: Claude Code (~3.62B tokens, 93 sessions) | Antigravity (~2314.0M tokens, 188 sessions) | Codex (~152.3M tokens, 12 sessions) | Meta Muse (~222.7M tokens, 4 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
 - **Meta Muse API calls**: Direct API usage reported manually adds ~196.2M tokens (190.0M input, 6.2M output) on top of local Muse sessions; the figure lives in scripts/meta-muse-api-usage.json and must be updated when it changes.
-- **Reference Comparisons**: The combined count is approximately 122 months (~10.2 years) at 51M tokens/month, or 16 months (~1.4 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~122 developers.
+- **Reference Comparisons**: The combined count is approximately 124 months (~10.3 years) at 51M tokens/month, or 17 months (~1.4 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~124 developers.
 - **Dashboard**: [AI Usage dashboard](https://www.agustindiazcano.com/agents-usage) with the per-agent breakdown, Jellyfish token pyramid and AFAW methodology.
 - **Benchmark Source**: [Jellyfish Q1 2026 study](https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/) reported 51M tokens/month at the median and 380M at the 90th percentile among 12,000 developers at 200 companies. These are reference rates, not a global ranking; accounting methods and coverage may differ.
 
