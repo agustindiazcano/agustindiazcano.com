@@ -1,10 +1,10 @@
 # Agustin Diaz-Cano - Software Engineer
 
 ## AI Agent Usage (Last 30 Days)
-- **Combined Total**: ~5.70 Billion tokens across 269 sessions (2026-11-07 to 2026-12-06).
-- **Per-Agent Breakdown**: Claude Code (~3.62B tokens, 91 sessions) | Antigravity (~1760.0M tokens, 166 sessions) | Codex (~123.4M tokens, 9 sessions) | Meta Muse (~201.3M tokens, 3 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
+- **Combined Total**: ~5.25 Billion tokens across 259 sessions (2026-11-08 to 2026-12-07).
+- **Per-Agent Breakdown**: Claude Code (~3.53B tokens, 90 sessions) | Antigravity (~1399.9M tokens, 157 sessions) | Codex (~123.4M tokens, 9 sessions) | Meta Muse (~201.3M tokens, 3 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
 - **Meta Muse API calls**: Direct API usage reported manually adds ~196.2M tokens (190.0M input, 6.2M output) on top of local Muse sessions; the figure lives in scripts/meta-muse-api-usage.json and must be updated when it changes.
-- **Reference Comparisons**: The combined count is approximately 112 months (~9.3 years) at 51M tokens/month, or 15 months (~1.3 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~112 developers.
+- **Reference Comparisons**: The combined count is approximately 103 months (~8.6 years) at 51M tokens/month, or 14 months (~1.2 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~103 developers.
 - **Dashboard**: [AI Usage dashboard](https://www.agustindiazcano.com/agents-usage) with the per-agent breakdown, Jellyfish token pyramid and AFAW methodology.
 - **Benchmark Source**: [Jellyfish Q1 2026 study](https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/) reported 51M tokens/month at the median and 380M at the 90th percentile among 12,000 developers at 200 companies. These are reference rates, not a global ranking; accounting methods and coverage may differ.
 
