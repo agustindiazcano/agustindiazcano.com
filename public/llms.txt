@@ -1,10 +1,10 @@
 # Agustin Diaz-Cano - Software Engineer
 
 ## AI Agent Usage (Last 30 Days)
-- **Combined Total**: ~4.16 Billion tokens across 224 sessions (2026-11-09 to 2026-12-08).
-- **Per-Agent Breakdown**: Claude Code (~2.99B tokens, 82 sessions) | Antigravity (~956.9M tokens, 136 sessions) | Codex (~17.8M tokens, 4 sessions) | Meta Muse (~200.7M tokens, 2 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
+- **Combined Total**: ~3.68 Billion tokens across 209 sessions (2026-11-10 to 2026-12-09).
+- **Per-Agent Breakdown**: Claude Code (~2.62B tokens, 81 sessions) | Antigravity (~838.2M tokens, 123 sessions) | Codex (~17.8M tokens, 4 sessions) | Meta Muse (~200.4M tokens, 1 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
 - **Meta Muse API calls**: Direct API usage reported manually adds ~196.2M tokens (190.0M input, 6.2M output) on top of local Muse sessions; the figure lives in scripts/meta-muse-api-usage.json and must be updated when it changes.
-- **Reference Comparisons**: The combined count is approximately 82 months (~6.8 years) at 51M tokens/month, or 11 months (~0.9 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~82 developers.
+- **Reference Comparisons**: The combined count is approximately 72 months (~6.0 years) at 51M tokens/month, or 10 months (~0.8 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~72 developers.
 - **Dashboard**: [AI Usage dashboard](https://www.agustindiazcano.com/agents-usage) with the per-agent breakdown, Jellyfish token pyramid and AFAW methodology.
 - **Benchmark Source**: [Jellyfish Q1 2026 study](https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/) reported 51M tokens/month at the median and 380M at the 90th percentile among 12,000 developers at 200 companies. These are reference rates, not a global ranking; accounting methods and coverage may differ.
 
