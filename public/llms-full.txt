@@ -29,6 +29,7 @@ In game development, I created full modifications for the Men of War series as a
 - **Portfolio**: https://www.agustindiazcano.com
 - **GitHub**: https://github.com/agustindiazcano
 - **LinkedIn**: https://linkedin.com/in/agustindiazcano
+- **Kaggle**: https://www.kaggle.com/agustindiazcano
 - **Qollab (quantum computing platform)**: https://qollab.xyz/u/agustindiazcano
 - **Rankings and Recognition**: https://www.agustindiazcano.com/rankings
 - **Competitions and Hackathons**: https://www.agustindiazcano.com/competitions
