@@ -1,32 +1,32 @@
 {
-  "period": "11-19 to 12-18",
+  "period": "11-20 to 12-19",
   "favoriteModel": "claude-sonnet-5-5",
-  "totalTokens": "1.83b",
-  "sessions": 83,
-  "activeDays": "24/30",
+  "totalTokens": "1.91b",
+  "sessions": 88,
+  "activeDays": "25/30",
   "longestStreak": "12 days",
-  "currentStreak": "9 days",
+  "currentStreak": "10 days",
   "codex": {
-    "totalTokens": 226221664,
-    "sessions": 36,
-    "inputTokens": 225294432,
-    "cachedInputTokens": 222030630,
-    "outputTokens": 927232,
+    "totalTokens": 252852665,
+    "sessions": 37,
+    "inputTokens": 251866410,
+    "cachedInputTokens": 248377124,
+    "outputTokens": 986255,
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 535980218,
-    "sessions": 100,
-    "turns": 3488,
-    "inputTokens": 31191192,
-    "cachedInputTokens": 500502991,
-    "outputTokens": 4286035
+    "totalTokens": 537000747,
+    "sessions": 102,
+    "turns": 3514,
+    "inputTokens": 31360505,
+    "cachedInputTokens": 501310649,
+    "outputTokens": 4329593
   },
   "combined": {
-    "totalTokens": "2.79b",
-    "sessions": 219
+    "totalTokens": "2.89b",
+    "sessions": 227
   },
-  "claudeTotalTokens": 1834095706,
+  "claudeTotalTokens": 1908673803,
   "metamuse": {
     "totalTokens": 196200000,
     "sessions": 0,
