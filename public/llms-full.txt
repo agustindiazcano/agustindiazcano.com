@@ -1,8 +1,8 @@
 # Agustin Diaz-Cano - Software Engineer
 
 ## AI Agent Usage (Last 30 Days)
-- **Combined Total**: ~3.10 Billion tokens across 269 sessions (2026-11-21 to 2026-12-20).
-- **Per-Agent Breakdown**: Claude Code (~1.98B tokens, 92 sessions) | Antigravity (~618.5M tokens, 134 sessions) | Codex (~308.8M tokens, 43 sessions) | Meta Muse (~196.2M tokens, 0 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
+- **Combined Total**: ~3.10 Billion tokens across 267 sessions (2026-11-22 to 2026-12-21).
+- **Per-Agent Breakdown**: Claude Code (~1.97B tokens, 90 sessions) | Antigravity (~619.5M tokens, 134 sessions) | Codex (~308.8M tokens, 43 sessions) | Meta Muse (~196.2M tokens, 0 sessions) | Grok (~0.0M tokens, 0 sessions) | Cursor (server-side only, 0 local transcript sessions, no local token counters).
 - **Meta Muse API calls**: Direct API usage reported manually adds ~196.2M tokens (190.0M input, 6.2M output) on top of local Muse sessions; the figure lives in scripts/meta-muse-api-usage.json and must be updated when it changes.
 - **Reference Comparisons**: The combined count is approximately 61 months (~5.1 years) at 51M tokens/month, or 8 months (~0.7 years) at 380M tokens/month. It is numerically comparable to one month at the median rate for ~61 developers.
 - **Dashboard**: [AI Usage dashboard](https://www.agustindiazcano.com/agents-usage) with the per-agent breakdown, Jellyfish token pyramid and AFAW methodology.
