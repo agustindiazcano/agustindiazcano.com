@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const now = new Date();
 const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
 const stats = { sessions: 0, turns: 0, input: 0, cache: 0, output: 0 };
-const daily = {};
+const daily = {}, sessionsByLastDay = {};
 const errors = [];
 let transcripts = 0, missingTranscripts = 0, withoutTokens = 0;
 for (const app of ['antigravity', 'antigravity-cli']) {
@@ -18,7 +18,7 @@ for (const app of ['antigravity', 'antigravity-cli']) {
     if (!existsSync(file)) { missingTranscripts++; continue; }
     transcripts++;
     try {
-      let active = false;
+      let active = false, lastDay = '';
       for (const line of readFileSync(file, 'utf8').split('\n')) {
         if (!line.trim()) continue;
         const event = JSON.parse(line);
@@ -30,13 +30,14 @@ for (const app of ['antigravity', 'antigravity-cli']) {
         if (!input && !cache && !output) { withoutTokens++; continue; }
         active = true;
         const day = `${time.getFullYear()}-${String(time.getMonth() + 1).padStart(2, '0')}-${String(time.getDate()).padStart(2, '0')}`;
+        if (day > lastDay) lastDay = day;
         const row = daily[day] ??= { turns: 0, input: 0, cache: 0, output: 0 };
         for (const result of [stats, row]) { result.turns++; result.input += input; result.cache += cache; result.output += output; }
       }
-      if (active) stats.sessions++;
+      if (active) { stats.sessions++; sessionsByLastDay[lastDay] = (sessionsByLastDay[lastDay] || 0) + 1; }
     } catch (error) { errors.push(`${file}: ${error.message}`); }
   }
 }
 stats.total = stats.input + stats.cache + stats.output;
-console.log(JSON.stringify({ start: start.toISOString(), end: now.toISOString(), stats, daily, transcripts, missingTranscripts, withoutTokens, errors }, null, 2));
+console.log(JSON.stringify({ start: start.toISOString(), end: now.toISOString(), stats, daily, sessionsByLastDay, transcripts, missingTranscripts, withoutTokens, errors }, null, 2));
 if (errors.length) process.exitCode = 1;

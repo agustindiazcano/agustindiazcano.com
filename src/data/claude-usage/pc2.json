@@ -1,0 +1,42 @@
+{
+  "measuredOn": "2026-12-25",
+  "expiresOn": "2027-01-24",
+  "days": {
+    "claude": {
+      "2026-12-25": {
+        "totalTokens": 7823232,
+        "sessions": 4
+      },
+      "2026-12-24": {
+        "totalTokens": 94780427,
+        "sessions": 5
+      }
+    },
+    "codex": {
+      "2026-12-12": {
+        "totalTokens": 104410517,
+        "sessions": 10,
+        "inputTokens": 104174590,
+        "cachedInputTokens": 103337957,
+        "outputTokens": 235927
+      },
+      "2026-12-24": {
+        "totalTokens": 35036539,
+        "sessions": 4,
+        "inputTokens": 34977450,
+        "cachedInputTokens": 34689430,
+        "outputTokens": 59089
+      }
+    },
+    "antigravity": {
+      "2026-12-12": {
+        "totalTokens": 42901788,
+        "sessions": 8,
+        "turns": 274,
+        "inputTokens": 1984884,
+        "cachedInputTokens": 40589421,
+        "outputTokens": 327483
+      }
+    }
+  }
+}

@@ -3,7 +3,10 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 
 const base = join(homedir(), '.claude');
-const cache = JSON.parse(readFileSync(join(base, 'stats-cache.json'), 'utf8'));
+// --transcripts-only (PC2): ignore the stats cache and count every day from the local transcripts.
+const cache = process.argv.includes('--transcripts-only')
+  ? { lastComputedDate: '0000-00-00', dailyModelTokens: [], dailyActivity: [] }
+  : JSON.parse(readFileSync(join(base, 'stats-cache.json'), 'utf8'));
 const now = new Date(), start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
 const localDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const firstDay = localDay(start), today = localDay(now), lastCached = cache.lastComputedDate;
@@ -18,7 +21,7 @@ for (const row of cache.dailyModelTokens) {
   }
 }
 for (const row of cache.dailyActivity) if (row.date >= firstDay && row.date <= today && row.date <= lastCached) sessionsByDay[row.date] = row.sessionCount || 0;
-const live = new Map(), liveSessions = new Set();
+const live = new Map(), liveSessions = new Map();
 const warnings = [];
 function scan(dir) {
   if (!existsSync(dir)) throw new Error(`Missing Claude projects directory: ${dir}`);
@@ -44,7 +47,7 @@ function scan(dir) {
       const key = `${event.requestId || ''}:${event.message.id}`;
       const old = live.get(key);
       if (!old || total >= old.total) live.set(key, { day, model, total });
-      if (event.sessionId && total) liveSessions.add(event.sessionId);
+      if (event.sessionId && total && day > (liveSessions.get(event.sessionId) || '')) liveSessions.set(event.sessionId, day);
     }
   }
 }
@@ -52,4 +55,7 @@ scan(join(base, 'projects'));
 for (const { day, model, total } of live.values()) { models[model] = (models[model] || 0) + total; daily[day] = (daily[day] || 0) + total; }
 const total = Object.values(models).reduce((a, b) => a + b, 0);
 const sessions = Object.values(sessionsByDay).reduce((a, b) => a + b, 0) + liveSessions.size;
-console.log(JSON.stringify({ firstDay, today, lastCached, total, sessions, models, daily, liveMessages: live.size, liveSessions: liveSessions.size, warnings }, null, 2));
+// Each live session is counted once, on its last active day.
+const liveSessionsByLastDay = {};
+for (const day of liveSessions.values()) liveSessionsByLastDay[day] = (liveSessionsByLastDay[day] || 0) + 1;
+console.log(JSON.stringify({ firstDay, today, lastCached, total, sessions, models, daily, liveMessages: live.size, liveSessions: liveSessions.size, liveSessionsByLastDay, warnings }, null, 2));

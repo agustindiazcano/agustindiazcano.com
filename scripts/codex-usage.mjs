@@ -7,7 +7,7 @@ import { zstdDecompressSync } from 'node:zlib';
 const root = process.env.CODEX_HOME || join(homedir(), '.codex');
 const end = new Date();
 const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29);
-const totals = {};
+const totals = {}, daily = {}, sessionsByLastDay = {};
 let sessions = 0, events = 0, first = null, last = null;
 const errors = [];
 
@@ -20,7 +20,7 @@ function scan(dir) {
     try {
       const bytes = readFileSync(file);
       const contents = (file.endsWith('.zst') ? zstdDecompressSync(bytes) : bytes).toString('utf8');
-      let previous = {}, active = false;
+      let previous = {}, active = false, lastDay = '';
       for (const line of contents.split('\n')) {
         if (!line.includes('token_count')) continue;
         let event;
@@ -36,13 +36,16 @@ function scan(dir) {
         events++;
         if (!first || time < first) first = time;
         if (!last || time > last) last = time;
-        for (const [key, value] of Object.entries(delta)) totals[key] = (totals[key] || 0) + value;
+        const day = `${time.getFullYear()}-${String(time.getMonth() + 1).padStart(2, '0')}-${String(time.getDate()).padStart(2, '0')}`;
+        if (day > lastDay) lastDay = day;
+        const row = daily[day] ??= {};
+        for (const result of [totals, row]) for (const [key, value] of Object.entries(delta)) result[key] = (result[key] || 0) + value;
       }
-      if (active) sessions++;
+      if (active) { sessions++; sessionsByLastDay[lastDay] = (sessionsByLastDay[lastDay] || 0) + 1; }
     } catch (error) { errors.push(`${file}: ${error.message}`); }
   }
 }
 scan(join(root, 'sessions'));
 scan(join(root, 'archived_sessions'));
-console.log(JSON.stringify({ start: start.toISOString(), end: end.toISOString(), sessions, events, totals, first, last, errors }, null, 2));
+console.log(JSON.stringify({ start: start.toISOString(), end: end.toISOString(), sessions, events, totals, daily, sessionsByLastDay, first, last, errors }, null, 2));
 if (errors.length) process.exitCode = 1;
