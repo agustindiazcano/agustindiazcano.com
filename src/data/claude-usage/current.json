@@ -1,11 +1,11 @@
 {
-  "period": "11-24 to 12-25",
+  "period": "11-27 to 12-26",
   "favoriteModel": "claude-sonnet-5-5",
-  "totalTokens": "2.25b",
-  "sessions": 108,
-  "activeDays": "26/30",
-  "longestStreak": "14 days",
-  "currentStreak": "14 days",
+  "totalTokens": "2.02b",
+  "sessions": 105,
+  "activeDays": "24/30",
+  "longestStreak": "15 days",
+  "currentStreak": "0 days",
   "codex": {
     "totalTokens": 448291576,
     "sessions": 57,
@@ -15,18 +15,18 @@
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 698726300,
-    "sessions": 145,
-    "turns": 4548,
-    "inputTokens": 39898791,
-    "cachedInputTokens": 652610213,
-    "outputTokens": 6217296
+    "totalTokens": 693819744,
+    "sessions": 138,
+    "turns": 4455,
+    "inputTokens": 39246957,
+    "cachedInputTokens": 648463733,
+    "outputTokens": 6109054
   },
   "combined": {
-    "totalTokens": "3.60b",
-    "sessions": 310
+    "totalTokens": "3.35b",
+    "sessions": 300
   },
-  "claudeTotalTokens": 2253015703,
+  "claudeTotalTokens": 2015267205,
   "metamuse": {
     "totalTokens": 196200000,
     "sessions": 0,
@@ -53,11 +53,11 @@
     "note": "Server-side only (cursor.com dashboard); no local token counters"
   },
   "pc1": {
-    "firstDay": "2026-11-24",
-    "lastDay": "2026-12-23",
+    "firstDay": "2026-11-27",
+    "lastDay": "2026-12-26",
     "claude": {
-      "totalTokens": 2150412044,
-      "sessions": 99
+      "totalTokens": 1912663546,
+      "sessions": 96
     },
     "codex": {
       "totalTokens": 308844520,
@@ -68,12 +68,12 @@
       "recordedSince": "12-12"
     },
     "antigravity": {
-      "totalTokens": 655824512,
-      "sessions": 137,
-      "turns": 4274,
-      "inputTokens": 37913907,
-      "cachedInputTokens": 612020792,
-      "outputTokens": 5889813
+      "totalTokens": 650917956,
+      "sessions": 130,
+      "turns": 4181,
+      "inputTokens": 37262073,
+      "cachedInputTokens": 607874312,
+      "outputTokens": 5781571
     }
   },
   "pc2": {
