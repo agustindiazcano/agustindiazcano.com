@@ -1,15 +1,23 @@
 {
-  "measuredOn": "2026-12-25",
-  "expiresOn": "2027-01-24",
+  "measuredOn": "2026-12-27",
+  "expiresOn": "2027-01-26",
   "days": {
     "claude": {
       "2026-12-25": {
-        "totalTokens": 7823232,
-        "sessions": 4
+        "totalTokens": 118250824,
+        "sessions": 8
+      },
+      "2026-12-27": {
+        "totalTokens": 36220272,
+        "sessions": 3
       },
       "2026-12-24": {
         "totalTokens": 94780427,
         "sessions": 5
+      },
+      "2026-12-26": {
+        "totalTokens": 44271894,
+        "sessions": 3
       }
     },
     "codex": {
@@ -26,6 +34,20 @@
         "inputTokens": 34977450,
         "cachedInputTokens": 34689430,
         "outputTokens": 59089
+      },
+      "2026-12-25": {
+        "totalTokens": 82385713,
+        "sessions": 4,
+        "inputTokens": 82220455,
+        "cachedInputTokens": 81342869,
+        "outputTokens": 165258
+      },
+      "2026-12-26": {
+        "totalTokens": 5655414,
+        "sessions": 1,
+        "inputTokens": 5647734,
+        "cachedInputTokens": 5544577,
+        "outputTokens": 7680
       }
     },
     "antigravity": {
@@ -36,6 +58,22 @@
         "inputTokens": 1984884,
         "cachedInputTokens": 40589421,
         "outputTokens": 327483
+      },
+      "2026-12-25": {
+        "totalTokens": 93629721,
+        "sessions": 11,
+        "turns": 440,
+        "inputTokens": 3439695,
+        "cachedInputTokens": 89765679,
+        "outputTokens": 424347
+      },
+      "2026-12-27": {
+        "totalTokens": 4155214,
+        "sessions": 7,
+        "turns": 60,
+        "inputTokens": 531302,
+        "cachedInputTokens": 3532935,
+        "outputTokens": 90977
       }
     }
   }
