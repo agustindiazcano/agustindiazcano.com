@@ -1,6 +1,6 @@
 {
-  "measuredOn": "2026-12-27",
-  "expiresOn": "2027-01-26",
+  "measuredOn": "2026-12-28",
+  "expiresOn": "2027-01-27",
   "days": {
     "claude": {
       "2026-12-25": {
@@ -8,8 +8,8 @@
         "sessions": 8
       },
       "2026-12-27": {
-        "totalTokens": 36220272,
-        "sessions": 3
+        "totalTokens": 208162256,
+        "sessions": 4
       },
       "2026-12-24": {
         "totalTokens": 94780427,
@@ -18,6 +18,10 @@
       "2026-12-26": {
         "totalTokens": 44271894,
         "sessions": 3
+      },
+      "2026-12-28": {
+        "totalTokens": 228572,
+        "sessions": 1
       }
     },
     "codex": {
@@ -68,12 +72,12 @@
         "outputTokens": 424347
       },
       "2026-12-27": {
-        "totalTokens": 4155214,
-        "sessions": 7,
-        "turns": 60,
-        "inputTokens": 531302,
-        "cachedInputTokens": 3532935,
-        "outputTokens": 90977
+        "totalTokens": 91940767,
+        "sessions": 14,
+        "turns": 430,
+        "inputTokens": 3197662,
+        "cachedInputTokens": 88209449,
+        "outputTokens": 533656
       }
     }
   }
