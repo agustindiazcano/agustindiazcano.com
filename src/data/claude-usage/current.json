@@ -1,8 +1,8 @@
 {
   "period": "11-29 to 12-28",
   "favoriteModel": "claude-opus-5-5",
-  "totalTokens": "1.92b",
-  "sessions": 113,
+  "totalTokens": "1.93b",
+  "sessions": 114,
   "activeDays": "25/30",
   "longestStreak": "15 days",
   "currentStreak": "3 days",
@@ -15,18 +15,18 @@
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 1087524539,
+    "totalTokens": 1088045523,
     "sessions": 168,
-    "turns": 5925,
-    "inputTokens": 55377976,
-    "cachedInputTokens": 1024117241,
-    "outputTokens": 8029322
+    "turns": 5928,
+    "inputTokens": 55387588,
+    "cachedInputTokens": 1024627504,
+    "outputTokens": 8030431
   },
   "combined": {
-    "totalTokens": "3.79b",
-    "sessions": 345
+    "totalTokens": "3.80b",
+    "sessions": 346
   },
-  "claudeTotalTokens": 1924626986,
+  "claudeTotalTokens": 1930027824,
   "metamuse": {
     "totalTokens": 196200000,
     "sessions": 0,
@@ -56,8 +56,8 @@
     "firstDay": "2026-11-29",
     "lastDay": "2026-12-28",
     "claude": {
-      "totalTokens": 1458933013,
-      "sessions": 92
+      "totalTokens": 1464333851,
+      "sessions": 93
     },
     "codex": {
       "totalTokens": 354759575,
@@ -68,12 +68,12 @@
       "recordedSince": "12-12"
     },
     "antigravity": {
-      "totalTokens": 859052263,
+      "totalTokens": 859573247,
       "sessions": 135,
-      "turns": 4781,
-      "inputTokens": 46755735,
-      "cachedInputTokens": 805552692,
-      "outputTokens": 6743836
+      "turns": 4784,
+      "inputTokens": 46765347,
+      "cachedInputTokens": 806062955,
+      "outputTokens": 6744945
     }
   },
   "pc2": {
