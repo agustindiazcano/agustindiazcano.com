@@ -1,32 +1,32 @@
 {
-  "period": "11-29 to 12-28",
-  "favoriteModel": "claude-opus-5-5",
-  "totalTokens": "1.93b",
-  "sessions": 114,
+  "period": "11-30 to 12-29",
+  "favoriteModel": "claude-opus-5-6",
+  "totalTokens": "2.19b",
+  "sessions": 115,
   "activeDays": "25/30",
   "longestStreak": "15 days",
-  "currentStreak": "3 days",
+  "currentStreak": "4 days",
   "codex": {
-    "totalTokens": 582247758,
-    "sessions": 64,
-    "inputTokens": 580515265,
-    "cachedInputTokens": 573155126,
-    "outputTokens": 1732493,
+    "totalTokens": 608146658,
+    "sessions": 66,
+    "inputTokens": 606362447,
+    "cachedInputTokens": 598731956,
+    "outputTokens": 1784211,
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 1088045523,
-    "sessions": 168,
-    "turns": 5928,
-    "inputTokens": 55387588,
-    "cachedInputTokens": 1024627504,
-    "outputTokens": 8030431
+    "totalTokens": 1118771343,
+    "sessions": 172,
+    "turns": 6072,
+    "inputTokens": 57360582,
+    "cachedInputTokens": 1053119984,
+    "outputTokens": 8290777
   },
   "combined": {
-    "totalTokens": "3.80b",
-    "sessions": 346
+    "totalTokens": "4.12b",
+    "sessions": 353
   },
-  "claudeTotalTokens": 1930027824,
+  "claudeTotalTokens": 2194942131,
   "metamuse": {
     "totalTokens": 196200000,
     "sessions": 0,
@@ -53,27 +53,27 @@
     "note": "Server-side only (cursor.com dashboard); no local token counters"
   },
   "pc1": {
-    "firstDay": "2026-11-29",
-    "lastDay": "2026-12-28",
+    "firstDay": "2026-11-30",
+    "lastDay": "2026-12-29",
     "claude": {
-      "totalTokens": 1464333851,
-      "sessions": 93
+      "totalTokens": 1729248158,
+      "sessions": 94
     },
     "codex": {
-      "totalTokens": 354759575,
-      "sessions": 45,
-      "inputTokens": 353495036,
-      "cachedInputTokens": 348240293,
-      "outputTokens": 1264539,
+      "totalTokens": 380658475,
+      "sessions": 47,
+      "inputTokens": 379342218,
+      "cachedInputTokens": 373817123,
+      "outputTokens": 1316257,
       "recordedSince": "12-12"
     },
     "antigravity": {
-      "totalTokens": 859573247,
-      "sessions": 135,
-      "turns": 4784,
-      "inputTokens": 46765347,
-      "cachedInputTokens": 806062955,
-      "outputTokens": 6744945
+      "totalTokens": 890299067,
+      "sessions": 139,
+      "turns": 4928,
+      "inputTokens": 48738341,
+      "cachedInputTokens": 834555435,
+      "outputTokens": 7005291
     }
   },
   "pc2": {
