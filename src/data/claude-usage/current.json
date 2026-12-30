@@ -1,32 +1,32 @@
 {
-  "period": "11-30 to 12-29",
+  "period": "12-01 to 12-30",
   "favoriteModel": "claude-opus-5-6",
-  "totalTokens": "2.19b",
-  "sessions": 115,
+  "totalTokens": "2.29b",
+  "sessions": 118,
   "activeDays": "25/30",
   "longestStreak": "15 days",
-  "currentStreak": "4 days",
+  "currentStreak": "5 days",
   "codex": {
-    "totalTokens": 608146658,
+    "totalTokens": 613285057,
     "sessions": 66,
-    "inputTokens": 606362447,
-    "cachedInputTokens": 598731956,
-    "outputTokens": 1784211,
+    "inputTokens": 611497540,
+    "cachedInputTokens": 603851316,
+    "outputTokens": 1787517,
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 1118771343,
-    "sessions": 172,
-    "turns": 6072,
-    "inputTokens": 57360582,
-    "cachedInputTokens": 1053119984,
-    "outputTokens": 8290777
+    "totalTokens": 1136851863,
+    "sessions": 173,
+    "turns": 6141,
+    "inputTokens": 57891544,
+    "cachedInputTokens": 1070557595,
+    "outputTokens": 8402724
   },
   "combined": {
-    "totalTokens": "4.12b",
-    "sessions": 353
+    "totalTokens": "4.24b",
+    "sessions": 357
   },
-  "claudeTotalTokens": 2194942131,
+  "claudeTotalTokens": 2289199342,
   "metamuse": {
     "totalTokens": 196200000,
     "sessions": 0,
@@ -53,27 +53,27 @@
     "note": "Server-side only (cursor.com dashboard); no local token counters"
   },
   "pc1": {
-    "firstDay": "2026-11-30",
-    "lastDay": "2026-12-29",
+    "firstDay": "2026-12-01",
+    "lastDay": "2026-12-30",
     "claude": {
-      "totalTokens": 1729248158,
-      "sessions": 94
+      "totalTokens": 1823505369,
+      "sessions": 97
     },
     "codex": {
-      "totalTokens": 380658475,
+      "totalTokens": 385796874,
       "sessions": 47,
-      "inputTokens": 379342218,
-      "cachedInputTokens": 373817123,
-      "outputTokens": 1316257,
+      "inputTokens": 384477311,
+      "cachedInputTokens": 378936483,
+      "outputTokens": 1319563,
       "recordedSince": "12-12"
     },
     "antigravity": {
-      "totalTokens": 890299067,
-      "sessions": 139,
-      "turns": 4928,
-      "inputTokens": 48738341,
-      "cachedInputTokens": 834555435,
-      "outputTokens": 7005291
+      "totalTokens": 908379587,
+      "sessions": 140,
+      "turns": 4997,
+      "inputTokens": 49269303,
+      "cachedInputTokens": 851993046,
+      "outputTokens": 7117238
     }
   },
   "pc2": {
