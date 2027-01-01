@@ -5,7 +5,7 @@ import { homedir } from 'node:os';
 
 const base = join(homedir(), '.local', 'share', 'muse', 'sessions');
 const end = new Date();
-const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29);
+const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - (Number(process.env.USAGE_DAYS || 30) - 1));
 const localDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 const totals = { input_tokens: 0, output_tokens: 0, cached_tokens: 0, cache_write_tokens: 0, cache_read_tokens: 0, reasoning_tokens: 0, total_tokens: 0 };

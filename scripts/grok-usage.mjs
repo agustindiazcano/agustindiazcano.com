@@ -4,7 +4,7 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 
 const now = new Date();
-const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
+const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - (Number(process.env.USAGE_DAYS || 30) - 1));
 const stats = { sessions: 0, turns: 0, input: 0, cache: 0, output: 0 };
 const models = {};
 const daily = {};

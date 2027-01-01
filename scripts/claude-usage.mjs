@@ -7,7 +7,7 @@ const base = join(homedir(), '.claude');
 const cache = process.argv.includes('--transcripts-only')
   ? { lastComputedDate: '0000-00-00', dailyModelTokens: [], dailyActivity: [] }
   : JSON.parse(readFileSync(join(base, 'stats-cache.json'), 'utf8'));
-const now = new Date(), start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 29);
+const now = new Date(), start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - (Number(process.env.USAGE_DAYS || 30) - 1));
 const localDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const firstDay = localDay(start), today = localDay(now), lastCached = cache.lastComputedDate;
 if (!lastCached || lastCached > today || !Array.isArray(cache.dailyModelTokens) || !Array.isArray(cache.dailyActivity)) throw new Error('Invalid Claude usage cache');

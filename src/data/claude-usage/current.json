@@ -1,41 +1,41 @@
 {
   "period": "12-03 to 01-01",
   "favoriteModel": "claude-opus-5-6",
-  "totalTokens": "2.25b",
-  "sessions": 111,
-  "activeDays": "23/30",
+  "totalTokens": "2.29b",
+  "sessions": 117,
+  "activeDays": "24/30",
   "longestStreak": "15 days",
-  "currentStreak": "0 days",
+  "currentStreak": "1 days",
   "codex": {
-    "totalTokens": 744258867,
-    "sessions": 74,
-    "inputTokens": 742219493,
-    "cachedInputTokens": 733307636,
-    "outputTokens": 2039374,
+    "totalTokens": 955178368,
+    "sessions": 83,
+    "inputTokens": 799259875,
+    "cachedInputTokens": 789609385,
+    "outputTokens": 2136394,
     "recordedSince": "12-12"
   },
   "antigravity": {
-    "totalTokens": 1274845554,
-    "sessions": 169,
+    "totalTokens": 1287200857,
+    "sessions": 189,
     "turns": 6663,
     "inputTokens": 70674479,
     "cachedInputTokens": 1195514040,
     "outputTokens": 8657035
   },
   "combined": {
-    "totalTokens": "4.46b",
-    "sessions": 354
+    "totalTokens": "4.53b",
+    "sessions": 389
   },
-  "claudeTotalTokens": 2247780181,
+  "claudeTotalTokens": 2289954884,
   "metamuse": {
-    "totalTokens": 196200000,
+    "totalTokens": 0,
     "sessions": 0,
-    "inputTokens": 190000000,
+    "inputTokens": 0,
     "cachedInputTokens": 0,
-    "outputTokens": 6200000,
-    "apiInputTokens": 190000000,
-    "apiOutputTokens": 6200000,
-    "apiTotalTokens": 196200000,
+    "outputTokens": 0,
+    "apiInputTokens": 0,
+    "apiOutputTokens": 0,
+    "apiTotalTokens": 0,
     "favoriteModel": "Unknown"
   },
   "grok": {
@@ -56,15 +56,15 @@
     "firstDay": "2026-12-03",
     "lastDay": "2027-01-01",
     "claude": {
-      "totalTokens": 1782086208,
-      "sessions": 90
+      "totalTokens": 1783403739,
+      "sessions": 91
     },
     "codex": {
-      "totalTokens": 516770684,
-      "sessions": 55,
-      "inputTokens": 515199264,
-      "cachedInputTokens": 508392803,
-      "outputTokens": 1571420,
+      "totalTokens": 573908086,
+      "sessions": 56,
+      "inputTokens": 572239646,
+      "cachedInputTokens": 564694552,
+      "outputTokens": 1668440,
       "recordedSince": "12-12"
     },
     "antigravity": {
@@ -77,9 +77,9 @@
     }
   },
   "pc2": {
-    "totalTokens": 921654432,
-    "sessions": 73,
-    "measuredOn": "2026-12-28",
-    "expiresOn": "2027-01-27"
+    "totalTokens": 1128649006,
+    "sessions": 106,
+    "measuredOn": "2027-01-01",
+    "expiresOn": "2027-01-31"
   }
 }

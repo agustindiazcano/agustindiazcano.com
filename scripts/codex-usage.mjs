@@ -6,7 +6,7 @@ import { zstdDecompressSync } from 'node:zlib';
 
 const root = process.env.CODEX_HOME || join(homedir(), '.codex');
 const end = new Date();
-const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - 29);
+const start = new Date(end.getFullYear(), end.getMonth(), end.getDate() - (Number(process.env.USAGE_DAYS || 30) - 1));
 const totals = {}, daily = {}, sessionsByLastDay = {};
 let sessions = 0, events = 0, first = null, last = null;
 const errors = [];

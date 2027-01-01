@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { readCurrent, readPc2, publish } from './usage-merge.mjs';
+import { record } from './usage-history.mjs';
 
 const run = script => JSON.parse(execFileSync(process.execPath, [fileURLToPath(new URL(script, import.meta.url))], { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 }));
 const claude = run('./claude-usage.mjs');
@@ -33,5 +34,6 @@ data.cursor = { totalTokens: 0, sessions: cursor.sessions, localCoverage: false,
 // PC1 totals are stored apart from the published (PC1 + PC2) figures, so neither machine overwrites the other.
 data.pc1 = { firstDay: claude.firstDay, lastDay: claude.today, claude: { totalTokens: data.claudeTotalTokens, sessions: data.sessions }, codex: data.codex, antigravity: data.antigravity };
 publish(data, readPc2());
+record({ claude, codex, antigravity, metamuse, grok });
 
 console.log(JSON.stringify({ period: data.period, claude: { totalTokens: data.claudeTotalTokens, sessions: data.sessions }, pc1: data.pc1, pc2: data.pc2, codex: data.codex, antigravity: data.antigravity, metamuse: { ...data.metamuse, review: metamuse.review }, grok: data.grok, cursor: data.cursor, combined: data.combined, warnings: { claudeSkippedFiles: claude.warnings || [], codexFirst: codex.first, antigravityMissingTranscripts: antigravity.missingTranscripts, antigravityWithoutTokens: antigravity.withoutTokens, grokUpdatesFiles: grok.updatesFiles, grokWithoutTokens: grok.withoutTokens, cursorLocalCoverage: cursor.localCoverage } }, null, 2));
